@@ -1,0 +1,45 @@
+body {
+  background: linear-gradient(135deg, #d4f1f9, #fefefe);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-container {
+  max-width: 600px;
+  margin-top: 80px;
+}
+
+.custom-card {
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  background-color: white;
+}
+
+.btn-primary, .btn-success {
+  border-radius: 25px;
+}
+
+input.form-control {
+  border-radius: 10px;
+}
+
+h2, h3 {
+  color: #003366;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.table {
+  background-color: #fff;
+}
+
+.alert {
+  border-radius: 10px;
+}
